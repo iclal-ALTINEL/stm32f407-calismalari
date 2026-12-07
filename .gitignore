@@ -1,0 +1,17 @@
+# Derleme çıktıları: kaynak koddan her zaman yeniden üretilebilir
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+*.list
+
+# Bilgisayara özel ayarlar: başkasının makinesinde işe yaramaz
+*.launch
+.settings/language.settings.xml
+
+# Debugger yapılandırma dosyaları (bilgisayara özel)
+*.cfg
